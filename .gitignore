@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+frontend/.next/
+frontend/out/
+backend/.venv/
+
+# Data (large files, not committed)
+data/ceid.duckdb
+data/raw/
+data/historical_assessments/
+*.pmtiles
+
+# Geometry files ARE committed (small, stable reference)
+# data/geometries/ is tracked
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist/
+build/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
